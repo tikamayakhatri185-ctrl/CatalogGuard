@@ -1,0 +1,6 @@
+{
+  "name": "CatalogGuard",
+  "description": "Local-first ecommerce CSV auditing, product data validation, and catalog correction software for Shopify and online merchants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
